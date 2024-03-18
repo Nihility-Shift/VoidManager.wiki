@@ -28,10 +28,11 @@ Once those steps are complete, you will be able to use the following:
 ### For Developers
 The mods created should be done following the usual **BepInEx** plugin framework, with a couple of additions to use the new features.
 - (Essential) [How to create mods with BepInEx](https://github.com/BepInEx/BepInEx/wiki/How-to-make-a-regular-plugin)
-- (Essential) [How to make your mod be managed by Void Manager](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/Home)
-- (Optional) [How to setup commands](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/Home)
-- (Optional) [How to setup UI](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/Home)
-- (Optional) [How to send data to other mods/clients](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/Home)
+- (Essential) [How to make your mod be managed by Void Manager](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/VoidPlugin-Class)
+- (Optional) [How to setup local chat commands](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/ChatCommand)
+- (Optional) [How to setup public chat commands](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/PublicCommand)
+- (Optional) How to setup UI
+- (Optional) How to send data to other mods/clients
 
 Additional pages which could be useful:
-- (Optional) [Visual Studio Void Manager template](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/Home)
+- (Optional) Visual Studio Void Manager template
