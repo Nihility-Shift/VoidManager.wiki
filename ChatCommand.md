@@ -33,7 +33,7 @@ class MyCommand : ChatCommand
 }
 ```
 ## Breakdown
-The `CommandAliases()` method provides Void Manager with all aliases for user usage. For the example below, the user typing in '/firstAlias' or '/alias2' would trigger the `Execute(string arguments)` function, providing any extra text as arguments. Command aliases registered in Void Manager and typed in by the user are compared in lowercase.
+The `CommandAliases()` method provides Void Manager with all aliases for user usage. For the example below, the user typing in `/firstAlias` or `/alias2` would trigger the `Execute(string arguments)` function, providing any extra text as arguments. Command aliases registered in Void Manager and typed in by the user are compared in lowercase.
 ```c#
 public override string[] CommandAliases()
 {
@@ -47,7 +47,7 @@ public override string Description()
     return "A brief and concise description";
 }
 ```
-The `Execute(string arguments)` function executes code. User text following the chat command is provided in the arguments string. If the user were to type `/firstalias arg1 arg2`, the function will be fed 'arg1 arg2'.
+The `Execute(string arguments)` function executes code. User text following the chat command is provided in the arguments string. If the user were to type `/firstalias arg1 arg2`, the function will be fed `arg1` and `arg2`.
 ```c#
 public override void Execute(string arguments)
 {
