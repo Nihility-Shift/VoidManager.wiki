@@ -1,4 +1,9 @@
+## Creation
+
 Chat Commands are created using classes which inherit from `VoidManager.Chat.Router.Command.ChatCommand`. No initialization is required, as the manager will find and instantiate all ChatCommand classes.
+
+> [!IMPORTANT]
+> Commands created using `ChatCommand` can only be executed by the **local** player using the prefix `/`
 
 ChatCommand classes require 3 method overrides for command aliases (command names), the command description, and the function for execution.
 ```c#
@@ -27,7 +32,7 @@ class MyCommand : ChatCommand
     }
 }
 ```
-
+## Breakdown
 The `CommandAliases()` method provides Void Manager with all aliases for user usage. For the example below, the user typing in '/firstAlias' or '/alias2' would trigger the `Execute(string arguments)` function, providing any extra text as arguments. Command aliases registered in Void Manager and typed in by the user are compared in lowercase.
 ```c#
 public override string[] CommandAliases()
