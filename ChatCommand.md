@@ -1,3 +1,6 @@
+> [!WARNING]
+> Ensure you have created a `VoidPlugin` class, [linked here](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/VoidPlugin-Class), otherwise commands will not be loaded!
+
 ## Creation
 
 Chat Commands are created using classes which inherit from `VoidManager.Chat.Router.Command.ChatCommand`. No initialization is required, as the manager will find and instantiate all ChatCommand classes.
