@@ -2,7 +2,7 @@
 Public Commands are created using classes which inherit from `VoidManager.Chat.Router.Command.PublicCommand`. No initialization is required, as the manager will find and instantiate all PublicCommand classes.
 
 > [!IMPORTANT]
-> These are executed using the `!` prefix and can be **used by any client in your hosted** session!
+> Commands created using `PublicCommand` can be executed by **any** player using the prefix `!` **if you are hosting the session**
 
 PublicCommand classes require 3 method overrides for command aliases (command names), the command description, and the function for execution.
 ```c#
@@ -33,7 +33,9 @@ class MyCommand : PublicCommand
 ```
 
 > [!NOTE]
-> The main change between `ChatCommand` and `PublicCommand` is `public override void Execute(string arguments, int sender)` - `int sender` is the player id of whoever sent the chat message.
+> `PublicCommand` is different from `ChatCommand` with: `public override void Execute(string arguments, int sender)`
+>
+> `int sender` - Contains the player id of whoever sent the command
 
 ## Breakdown
 The `CommandAliases()` method provides Void Manager with all aliases for usage. For the example below, any user typing in `!firstAlias` or `!alias2` would trigger the `Execute(string arguments, int sender)` function, providing any extra text as arguments and the id of the message sender as the sender id. Command aliases registered in Void Manager and typed in by users are compared in lowercase.
