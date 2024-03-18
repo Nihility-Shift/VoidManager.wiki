@@ -1,3 +1,6 @@
+> [!WARNING]
+> Ensure you have created a `VoidPlugin` class, [linked here](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/VoidPlugin-Class), otherwise commands will not be loaded!
+
 ## Creation
 Public Commands are created using classes which inherit from `VoidManager.Chat.Router.Command.PublicCommand`. No initialization is required, as the manager will find and instantiate all PublicCommand classes.
 
