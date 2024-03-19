@@ -31,7 +31,7 @@ The mods created should be done following the usual **BepInEx** plugin framework
 - (Essential) [How to make your mod be managed by Void Manager](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/VoidPlugin-Class)
 - (Optional) [How to setup local chat commands](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/ChatCommand)
 - (Optional) [How to setup public chat commands](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/PublicCommand)
-- (Optional) How to setup UI
+- (Optional) [How to setup UI](https://github.com/Void-Crew-Modding-Team/VoidManager/wiki/ModSettingsMenu)
 - (Optional) How to send data to other mods/clients
 
 Additional pages which could be useful:
